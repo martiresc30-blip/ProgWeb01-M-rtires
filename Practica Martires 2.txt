@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad Práctica 1 - HTML5 Moderno</title>
+    
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f3f4f6;
+            --card-bg: #ffffff;
+            --text-color: #1f2937;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { opacity: 0.9; }
+
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        
+        section, article {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        section:hover { transform: translateY(-5px); }
+
+        h2.section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background-color: #f8fafc; color: var(--primary-color); }
+        tr:hover { background-color: #f1f5f9; }
+
+       
+        form { display: flex; flex-direction: column; gap: 1rem; }
+        input[type="text"] {
+            padding: 10px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            outline: none;
+        }
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover { background-color: #1d4ed8; }
+
+        
+        .btn-link {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #10b981;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 5px;
+            margin-right: 5px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #1f2937;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Desarrollo Web I</h1>
+        <p>Práctica de HTML5 - Universidad UFHEC</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2 class="section-title">Tipografía y Textos</h2>
+            
+            <h1>Encabezado Nivel 1</h1>
+            <h3>Encabezado Nivel 3</h3>
+            <h6>Encabezado Nivel 6</h6>
+
+            <p>Este es el <strong>primer párrafo</strong> descriptivo. HTML permite organizar el contenido mediante bloques de texto legibles.</p>
+            <p>Aquí tenemos un <em>segundo párrafo</em> para demostrar la separación de bloques en el documento web.</p>
+            <p>Finalmente, el tercer párrafo cierra esta sección de práctica de textos básicos.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Multimedia y Enlaces</h2>
+            
+            <p>Prueba de enlaces:</p>
+            <a href="https://www.google.com" class="btn-link">Ir a Google</a>
+            <a href="https://www.wikipedia.org" target="_blank" class="btn-link">Wiki (Nueva Pestaña)</a>
+
+            <p>Imagen ajustada (width/height):</p>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                 alt="Computadora portátil con código de programación" 
+                 width="100%" 
+                 height="200" 
+                 style="object-fit: cover; border-radius: 8px;">
+        </section>
+
+        <section>
+            <h2 class="section-title">Listas</h2>
+            
+            <h3>Mis 3 Películas Favoritas (Ordenada)</h3>
+            <ol>
+                <li>Interstellar</li>
+                <li>El Padrino</li>
+                <li>Matrix</li>
+            </ol>
+
+            <h3>Mis 3 Colores Favoritos (No Ordenada)</h3>
+            <ul>
+                <li>Azul Marino</li>
+                <li>Verde Esmeralda</li>
+                <li>Gris Espacial</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 class="section-title">Datos Tabulados</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Matrícula</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan</td>
+                        <td>Pérez</td>
+                        <td>2023-0001</td>
+                    </tr>
+                    <tr>
+                        <td>Maria</td>
+                        <td>Gómez</td>
+                        <td>2023-0002</td>
+                    </tr>
+                    <tr>
+                        <td>Carlos</td>
+                        <td>Díaz</td>
+                        <td>2023-0003</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <article>
+            <h2 class="section-title">Artículo Semántico</h2>
+            <p>Este bloque está dentro de una etiqueta <code>&lt;article&gt;</code>. Según HTML5, esta etiqueta se usa para contenido que tiene sentido por sí mismo, como una noticia, un post de blog o un comentario.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </article>
+
+        <section>
+            <h2 class="section-title">Formulario de Contacto</h2>
+            <form action="#" method="POST">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre aquí..." required>
+                
+                <button type="submit">Enviar Información</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2023 - Estudiante de Programación Web I</p>
+        <small>Documento creado para fines educativos UFHEC</small>
+    </footer>
+
+</body>
+</html>
